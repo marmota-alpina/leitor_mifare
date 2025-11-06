@@ -1,0 +1,20 @@
+[package]
+name = "leitor_mifare"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.90"
+
+[dependencies]
+pcsc = "2.8"
+thiserror = "2.0"
+clap = { version = "4.5", features = ["derive"] }
+
+[dev-dependencies]
+
+[lib]
+name = "leitor_mifare"
+path = "src/lib.rs"
+
+[[bin]]
+name = "leitor_mifare"
+path = "src/main.rs"
